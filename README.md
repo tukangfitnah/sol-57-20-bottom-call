@@ -1,6 +1,8 @@
 # sol-57-20-bottom-call
 
 [![make.fun · u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b](https://make.fun/badge/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b.svg)](https://make.fun/bounty/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b)
+[![rank](https://make.fun/badge/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b/tukangfitnah/sol-57-20-bottom-call/rank.svg)](https://make.fun/bounty/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b)
+[![reward](https://make.fun/badge/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b/tukangfitnah/sol-57-20-bottom-call/reward.svg)](https://make.fun/bounty/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b)
 
 Entry for the make.fun bounty **"Prediction: Solana's Lowest Price in the Next 24 Hours"**
 (slug: `u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b`).
@@ -45,5 +47,5 @@ no clock. Two runs produce byte-identical output (see `AUDIT.md`).
 
 - `main.py` — the entry generator (validates the line, then writes it)
 - `RESEARCH.md` — verified prices, levels and sources
-- `AUDIT.md` — independent audit against the brief and the gates
+- `AUDIT.md` — audit against the brief and the gates
 - `LICENSE` — MIT
